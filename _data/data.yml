@@ -155,7 +155,7 @@ projects:
     assignments:
       - title: dicom_parser
         link: "https://github.com/open-dicom/dicom_parser"
-        tagline: "A Python library I wrote during my PhD for reading DICOM headers, the metadata of medical images, built on pydicom (2020–2023)."
+        tagline: "A Python library I wrote during my PhD for reading DICOM headers, the metadata of medical images, built on pydicom (2020–2023). Now retired; its CSA parser lives on in csa_header."
 
       - title: The Labbing Project
         link: "https://github.com/TheLabbingProject"
